@@ -1,6 +1,17 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUp, ChevronDown, Headphones } from "lucide-react";
+import upiLogo from "../assets/images/upi_logo.png";
+import visaLogo from "../assets/images/VISA-Logo-2006.png";
+import mastercardLogo from "../assets/images/master_card.png";
+import rupayLogo from "../assets/images/Rupay-Logo.png";
+
+const PAYMENT_METHODS = [
+  { name: "UPI", src: upiLogo },
+  { name: "VISA", src: visaLogo },
+  { name: "Mastercard", src: mastercardLogo },
+  { name: "RuPay", src: rupayLogo },
+];
 
 function FacebookIcon({ size = 18 }) {
   return (
@@ -274,22 +285,29 @@ function Footer() {
             </button>
           </form>
 
-          <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-300">
-            <span className="text-slate-400">Accepted Payments:</span>
-            {["UPI", "VISA", "Mastercard", "RuPay", "COD"].map((method) => (
-              <span
-                key={method}
-                className="rounded-md border border-slate-700 bg-slate-900 px-2.5 py-1 tracking-wide"
-              >
-                {method}
-              </span>
-            ))}
-          </div>
+    <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-300">
+        <span className="text-slate-400">Accepted Payments:</span>
+        {PAYMENT_METHODS.map(({ name, src }) => (
+          <span
+            key={name}
+            className="inline-flex h-[34px] w-[78px] items-center justify-center rounded-md border border-slate-700 bg-white px-1 py-0.5"
+          >
+            <img
+              src={src}
+              alt={name}
+              width={70}
+              height={30}
+              className="h-[30px] w-[70px] object-contain"
+              loading="lazy"
+            />
+          </span>
+        ))}
+     </div>
         </div>
 
         {/* Bottom Copyright & Back to Top */}
         <div className="mt-6 flex flex-col items-start justify-between gap-3 border-t border-slate-800/80 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:text-sm">
-          <p>© 2026 ElectroMart Electronics. All rights reserved.</p>
+          <p>© Design and Develop by <a href="https://beltus.in/">Beltus</a></p>
 
           <button
             type="button"
