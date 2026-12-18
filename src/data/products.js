@@ -1,3 +1,53 @@
+import category1 from "../assets/images/category/category_1.avif";
+import category2 from "../assets/images/category/category_2.avif";
+import category3 from "../assets/images/category/category_3.avif";
+import category4 from "../assets/images/category/category_4.avif";
+import category5 from "../assets/images/category/category_5.avif";
+import category6 from "../assets/images/category/category_6.avif";
+import category7 from "../assets/images/category/category_7.avif";
+import category8 from "../assets/images/category/category_8.avif";
+import category9 from "../assets/images/category/category_9.avif";
+import category10 from "../assets/images/category/category_10.avif";
+import category11 from "../assets/images/category/category_11.avif";
+import category12 from "../assets/images/category/category_12.avif";
+
+
+
+
+// ====== product images 
+import phone1 from "../assets/images/product/phone1.avif";
+import phone2 from "../assets/images/product/phone2.avif";
+import phone3 from "../assets/images/product/phone3.avif";
+import phone4 from "../assets/images/product/phone4.avif";
+import laptop1 from "../assets/images/product/laptop1.avif";
+import laptop2 from "../assets/images/product/laptop2.avif";
+import laptop3 from "../assets/images/product/laptop3.avif";
+import tablet1 from "../assets/images/product/tablet1.avif";
+import tablet2 from "../assets/images/product/tablet2.avif";
+import tv1 from "../assets/images/product/tv1.avif";
+import tv2 from "../assets/images/product/tv2.avif";
+import headphone1 from "../assets/images/product/headphone1.avif";
+import headphone2 from "../assets/images/product/headphone2.avif";
+import headphone3 from "../assets/images/product/headphone3.avif";
+import earbud1 from "../assets/images/product/earbud1.avif";
+import earbud2 from "../assets/images/product/earbud2.avif";
+import watch1 from "../assets/images/product/watch1.avif";
+import watch2 from "../assets/images/product/watch2.avif";
+import watch3 from "../assets/images/product/watch3.avif";
+import console1 from "../assets/images/product/console1.avif";
+import console2 from "../assets/images/product/console2.avif";
+import gaming1 from "../assets/images/product/gaming1.avif";
+import gaming2 from "../assets/images/product/gaming2.avif";
+import gaming3 from "../assets/images/product/gaming3.avif"; 
+import camera1 from "../assets/images/product/camera1.avif";
+import camera2 from "../assets/images/product/camera2.avif";
+import speaker1 from "../assets/images/product/speaker1.avif";
+import speaker2 from "../assets/images/product/speaker2.avif";
+import acc1 from "../assets/images/product/acc1.avif";
+import acc2 from "../assets/images/product/acc2.avif";
+
+
+
 export const FALLBACK_IMAGE =
   "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&auto=format&fit=crop&q=80";
 
@@ -8,8 +58,7 @@ export const categories = [
     slug: "smartphones",
     description: "5G flagships & camera phones",
     count: 4,
-    image:
-      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700&auto=format&fit=crop&q=80",
+    image: category1,
   },
   {
     id: 2,
@@ -18,7 +67,7 @@ export const categories = [
     description: "Ultrabooks & pro workstations",
     count: 3,
     image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700&auto=format&fit=crop&q=80",
+      category2,
   },
   {
     id: 3,
@@ -27,7 +76,7 @@ export const categories = [
     description: "Work & creative slates",
     count: 2,
     image:
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=700&auto=format&fit=crop&q=80",
+      category3,
   },
   {
     id: 4,
@@ -36,7 +85,7 @@ export const categories = [
     description: "4K OLED & QLED displays",
     count: 2,
     image:
-      "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=700&auto=format&fit=crop&q=80",
+     category4,
   },
   {
     id: 5,
@@ -44,116 +93,114 @@ export const categories = [
     slug: "headphones",
     description: "Active noise cancelling audio",
     count: 3,
-    image:
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&auto=format&fit=crop&q=80",
-  },
+    image: category5  },
   {
     id: 6,
     name: "Earbuds",
     slug: "earbuds",
     description: "True wireless everyday sound",
     count: 2,
-    image:
-      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category6  },
   {
     id: 7,
     name: "Smartwatches",
     slug: "smartwatches",
     description: "AMOLED fitness & health trackers",
     count: 3,
-    image:
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category7  },
   {
     id: 8,
     name: "Gaming Consoles",
     slug: "gaming-consoles",
     description: "Next-gen 4K gaming systems",
     count: 2,
-    image:
-      "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category8  },
   {
     id: 9,
     name: "Gaming Accessories",
     slug: "gaming-accessories",
     description: "Controllers, keyboards & gear",
     count: 3,
-    image:
-      "https://images.unsplash.com/photo-1592840496694-26d035b52b48?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category9  },
   {
     id: 10,
     name: "Cameras",
     slug: "cameras",
     description: "Mirrorless & creator kits",
     count: 2,
-    image:
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category10  },
   {
     id: 11,
     name: "Speakers",
     slug: "speakers",
     description: "Portable & home wireless audio",
     count: 2,
-    image:
-      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category11  },
   {
     id: 12,
     name: "Computer Accessories",
     slug: "computer-accessories",
     description: "Hubs, mice, docks & essentials",
     count: 2,
-    image:
-      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category12  },
 ];
+
+import appleLogo from "../assets/images/features/apple-logo.jpg";
+import samsung from "../assets/images/features/samsung-logo.jpg";
+import sony from "../assets/images/features/Sony-logo.png";
+import dell from "../assets/images/features/Dell_Logo.png";
+import Bose from "../assets/images/features/Bose-logo.png";
+import Logitech from "../assets/images/features/Logitech-logo.png";
+import Canon from "../assets/images/features/canon-logo.png";
+import Nintendo from "../assets/images/features/Nintendo-Logo-1983.png";
+
+
 
 export const featuredBrands = [
-  { name: "Apple", tagline: "Ecosystem & Silicon" },
-  { name: "Samsung", tagline: "AMOLED & Galaxy AI" },
-  { name: "Sony", tagline: "Studio Audio & Alpha" },
-  { name: "Dell", tagline: "XPS Pro Computing" },
-  { name: "Bose", tagline: "Acoustic Precision" },
-  { name: "Logitech", tagline: "Pro Peripherals" },
-  { name: "Canon", tagline: "EOS Imaging" },
-  { name: "Nintendo", tagline: "Play Anywhere" },
+  { name: "Apple", tagline: "Ecosystem & Silicon", logo: appleLogo },
+  { name: "Samsung", logo: samsung},
+  { name: "Sony", logo: sony },
+  { name: "Dell", logo: dell },
+  { name: "Bose", logo: Bose },
+  { name: "Logitech", logo: Logitech },
+  { name: "Canon", logo: Canon },
+  { name: "Nintendo", logo: Nintendo },
 ];
 
+
+
+
 const IMG = {
-  phone1: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=80",
-  phone2: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800&auto=format&fit=crop&q=80",
-  phone3: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=800&auto=format&fit=crop&q=80",
-  phone4: "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800&auto=format&fit=crop&q=80",
-  laptop1: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&auto=format&fit=crop&q=80",
-  laptop2: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&auto=format&fit=crop&q=80",
-  laptop3: "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=800&auto=format&fit=crop&q=80",
-  tablet1: "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&auto=format&fit=crop&q=80",
-  tablet2: "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=800&auto=format&fit=crop&q=80",
-  tv1: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=800&auto=format&fit=crop&q=80",
-  tv2: "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&auto=format&fit=crop&q=80",
-  headphone1: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
-  headphone2: "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&auto=format&fit=crop&q=80",
-  headphone3: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&auto=format&fit=crop&q=80",
-  earbud1: "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=800&auto=format&fit=crop&q=80",
-  earbud2: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&auto=format&fit=crop&q=80",
-  watch1: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80",
-  watch2: "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&auto=format&fit=crop&q=80",
-  watch3: "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&auto=format&fit=crop&q=80",
-  console1: "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=800&auto=format&fit=crop&q=80",
-  console2: "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800&auto=format&fit=crop&q=80",
-  gaming1: "https://images.unsplash.com/photo-1592840496694-26d035b52b48?w=800&auto=format&fit=crop&q=80",
-  gaming2: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=80",
-  gaming3: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800&auto=format&fit=crop&q=80",
-  camera1: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&auto=format&fit=crop&q=80",
-  camera2: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&auto=format&fit=crop&q=80",
-  speaker1: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&auto=format&fit=crop&q=80",
-  speaker2: "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800&auto=format&fit=crop&q=80",
-  acc1: "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&auto=format&fit=crop&q=80",
-  acc2: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&auto=format&fit=crop&q=80",
+  phone1,
+  phone2,
+  phone3,
+  phone4,
+  laptop1,
+  laptop2,
+  laptop3,
+  tablet1,
+  tablet2,
+  tv1,
+  tv2,
+   headphone1,
+  headphone2,
+  headphone3,
+  earbud1,
+  earbud2,
+  watch1,
+  watch2,
+  watch3,
+  console1,
+  console2,
+  gaming1,
+  gaming2,
+  gaming3,
+  camera1,
+  camera2,
+  speaker1,
+  speaker2,
+  acc1,
+  acc2,
 };
 
 const rawProducts = [

@@ -131,7 +131,7 @@ function Header() {
       <div className="bg-[#101828] px-3 py-1.5 text-white sm:px-4 sm:py-2">
         <div className="mx-auto flex max-w-7xl items-center justify-center text-center text-[11px] sm:text-xs md:text-sm">
           <p className="truncate">
-            <span className="font-semibold text-cyan-400">
+            <span className="font-semibold text-[#F59E0B]">
               ElectroMart Exclusive:
             </span>{" "}
             Free Express Shipping Above ₹999 · 1-Year Brand Warranty

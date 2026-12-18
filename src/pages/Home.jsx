@@ -288,44 +288,51 @@ function Home() {
         </div>
       </section>
 
-      {/* 7. Featured Brands */}
-      <section className="border-y border-slate-200/70 bg-white py-10 sm:py-12">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-6 flex items-center justify-between gap-3">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">
-                Official Storefronts
-              </p>
-              <h2 className="mt-1 text-xl font-bold text-[#101828] sm:text-2xl">
-                Featured Global Brands
-              </h2>
-            </div>
-            <Link
-              to="/shop"
-              className="text-xs font-semibold text-blue-600 hover:underline sm:text-sm"
-            >
-              Explore all brands →
-            </Link>
-          </div>
+   {/* 7. Featured Brands */}
+<section className="border-y border-slate-200/70 bg-white py-10 sm:py-12">
+  <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div className="mb-6 flex items-center justify-between gap-3">
+      <div>
+        <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">
+          Official Storefronts
+        </p>
+        <h2 className="mt-1 text-xl font-bold text-[#101828] sm:text-2xl">
+          Featured Global Brands
+        </h2>
+      </div>
+      <Link
+        to="/shop"
+        className="text-xs font-semibold text-blue-600 hover:underline sm:text-sm"
+      >
+        Explore all brands →
+      </Link>
+    </div>
 
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
-            {featuredBrands.map((brand) => (
-              <Link
-                key={brand.name}
-                to={`/shop?brand=${encodeURIComponent(brand.name)}`}
-                className="group flex flex-col items-center justify-center rounded-2xl border border-slate-200/80 bg-slate-50/70 px-3 py-4 text-center transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-white hover:shadow-md"
-              >
-                <span className="text-sm font-extrabold tracking-tight text-[#101828] group-hover:text-blue-600 sm:text-base">
-                  {brand.name}
-                </span>
-                <span className="mt-1 text-[11px] text-slate-500">
-                  {brand.tagline}
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+    <div className="brand-marquee-wrapper relative overflow-hidden">
+      {/* Optional edge fade */}
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 bg-gradient-to-r from-white to-transparent sm:w-14" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 bg-gradient-to-l from-white to-transparent sm:w-14" />
+
+      <div className="brand-marquee-track gap-4 py-1">
+        {[...featuredBrands, ...featuredBrands].map((brand, index) => (
+          <Link
+            key={`${brand.name}-${index}`}
+            to={`/shop?brand=${encodeURIComponent(brand.name)}`}
+            aria-label={brand.name}
+            className="group flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl border border-slate-200/80 bg-white p-1 transition hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-md sm:h-20 sm:w-38"
+          >
+            <img
+              src={brand.logo}
+              alt={brand.name}
+              className="max-h-10 w-auto max-w-[120px] object-contain sm:max-h-12 sm:max-w-[140px]"
+              loading="lazy"
+            />
+          </Link>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* 8. Premium Smartphone Collection */}
       <section className="bg-slate-50 py-10 sm:py-14">
@@ -548,7 +555,7 @@ function Home() {
       </section>
 
       {/* 16. Recently Viewed Products */}
-      {recentlyViewed.length > 0 && (
+      {/* {recentlyViewed.length > 0 && (
         <section className="border-t border-slate-200/70 bg-slate-50 py-10 sm:py-14">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <SectionHeading
@@ -563,7 +570,7 @@ function Home() {
             </div>
           </div>
         </section>
-      )}
+      )} */}
 
       {/* 17. Newsletter Subscription */}
       <section className="bg-white px-4 py-10 sm:px-6 sm:py-14 lg:px-8">

@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import bannerImg1 from "../assets/images/banner/banner_img1.avif";
+import bannerImg2 from "../assets/images/banner/banner_img2.avif";
+import bannerImg3 from "../assets/images/banner/banner_img3.avif";
+import bannerImg4 from "../assets/images/banner/banner_img4.avif";
 
 const slides = [
   {
@@ -11,7 +15,7 @@ const slides = [
     action: "Shop Smartphones",
     to: "/shop?category=smartphones",
     image:
-      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1600&auto=format&fit=crop&q=85",
+      bannerImg1,
     alt: "Flagship smartphones showcase",
   },
   {
@@ -22,7 +26,7 @@ const slides = [
     action: "Explore Laptops",
     to: "/shop?category=laptops",
     image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1600&auto=format&fit=crop&q=85",
+      bannerImg2,
     alt: "Premium laptop workspace",
   },
   {
@@ -33,7 +37,7 @@ const slides = [
     action: "Explore Accessories",
     to: "/shop?category=computer-accessories",
     image:
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1600&auto=format&fit=crop&q=85",
+      bannerImg3,
     alt: "Premium wireless audio and smart accessories",
   },
   {
@@ -44,7 +48,7 @@ const slides = [
     action: "Explore Deals",
     to: "/shop?deals=true",
     image:
-      "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1600&auto=format&fit=crop&q=85",
+      bannerImg4,
     alt: "Curated collection of electronics on special offer",
   },
 ];

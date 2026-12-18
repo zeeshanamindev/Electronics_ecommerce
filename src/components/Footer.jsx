@@ -102,7 +102,7 @@ function Footer() {
                 <Headphones size={22} />
               </div>
               <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">
-                Electro<span className="text-cyan-400">Mart</span>
+                Electro<span className="text-[#F59E0B]">Mart</span>
               </h2>
             </Link>
 
@@ -148,22 +148,22 @@ function Footer() {
           >
             <ul className="space-y-2.5 text-sm text-slate-400">
               <li>
-                <Link to="/" className="transition hover:text-cyan-400">
+                <Link to="/" className="transition hover:text-[#F59E0B]">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="transition hover:text-cyan-400">
+                <Link to="/about" className="transition hover:text-[#F59E0B]">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/shop" className="transition hover:text-cyan-400">
+                <Link to="/shop" className="transition hover:text-[#F59E0B]">
                   Shop
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="transition hover:text-cyan-400">
+                <Link to="/contact" className="transition hover:text-[#F59E0B]">
                   Contact Us
                 </Link>
               </li>
@@ -179,14 +179,14 @@ function Footer() {
           >
             <ul className="space-y-2.5 text-sm text-slate-400">
               <li>
-                <Link to="/faq" className="transition hover:text-cyan-400">
+                <Link to="/faq" className="transition hover:text-[#F59E0B]">
                   FAQ
                 </Link>
               </li>
               <li>
                 <Link
                   to="/shipping-policy"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Shipping Policy
                 </Link>
@@ -194,7 +194,7 @@ function Footer() {
               <li>
                 <Link
                   to="/returns-refunds"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Returns &amp; Refunds
                 </Link>
@@ -202,13 +202,13 @@ function Footer() {
               <li>
                 <Link
                   to="/privacy-policy"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link to="/terms" className="transition hover:text-cyan-400">
+                <Link to="/terms" className="transition hover:text-[#F59E0B]">
                   Terms &amp; Conditions
                 </Link>
               </li>
@@ -226,7 +226,7 @@ function Footer() {
               <li>
                 <Link
                   to="/shop?category=smartphones"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Smartphones
                 </Link>
@@ -234,7 +234,7 @@ function Footer() {
               <li>
                 <Link
                   to="/shop?category=laptops"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Laptops
                 </Link>
@@ -242,7 +242,7 @@ function Footer() {
               <li>
                 <Link
                   to="/shop?category=headphones"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Headphones
                 </Link>
@@ -250,7 +250,7 @@ function Footer() {
               <li>
                 <Link
                   to="/shop?category=smartwatches"
-                  className="transition hover:text-cyan-400"
+                  className="transition hover:text-[#F59E0B]"
                 >
                   Smartwatches
                 </Link>
@@ -284,6 +284,8 @@ function Footer() {
               {newsletterSent ? "Subscribed" : "Subscribe"}
             </button>
           </form>
+
+          {/* ------- pyaments logo -------- */}
 
     <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-300">
         <span className="text-slate-400">Accepted Payments:</span>
