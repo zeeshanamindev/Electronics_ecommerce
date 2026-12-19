@@ -1,4 +1,32 @@
 import React, { useMemo, useState } from "react";
+import tablet2 from "../assets/images/product/tablet2.avif";
+import tablet1 from "../assets/images/product/tablet2.avif";
+import phone1 from "../assets/images/product/phone1.avif";
+import phone2 from "../assets/images/product/phone1.avif";
+import headphone1 from "../assets/images/product/headphone1.avif";
+import headphone2 from "../assets/images/product/headphone1.avif";
+import headphone3 from "../assets/images/product/headphone3.avif";
+import watch1 from "../assets/images/product/watch1.avif";
+import watch2 from "../assets/images/product/watch1.avif";
+import category10 from "../assets/images/category/category_10.avif";
+import category12 from "../assets/images/category/category_12.avif";
+import tablet1 from "../assets/images/product/tablet1.avif";
+import speaker1 from "../assets/images/product/speaker1.avif";
+import gaming1 from "../assets/images/product/gaming1.avif";
+import gaming2 from "../assets/images/product/gaming1.avif";
+import tv1 from "../assets/images/product/tv1.avif";
+import tv2 from "../assets/images/product/tv1.avif";
+import camera1 from "../assets/images/product/camera1.avif";
+import laptop3 from "../assets/images/product/laptop3.avif";
+import earbud1 from "../assets/images/product/earbud1.avif";
+import speaker1 from "../assets/images/product/speaker1.avif";
+import category10 from "../assets/images/category/category_10.avif";
+
+
+
+
+
+
 
 export const categories = [
   {
@@ -6,89 +34,69 @@ export const categories = [
     name: "All Electronics",
     slug: "electronics",
     count: 13,
-    image:
-      "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700&auto=format&fit=crop&q=80",
-  },
+    image:category10  },
   {
     id: 1,
     name: "Smartphones",
     slug: "smartphones",
     count: 120,
-    image:
-      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500",
+    image:phone1
   },
   {
     id: 2,
     name: "Laptops",
     slug: "laptops",
     count: 85,
-    image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500",
-  },
+    image:tablet2  },
   {
     id: 3,
     name: "Headphones",
     slug: "headphones",
     count: 65,
-    image:
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
-  },
+    image:headphone1  },
   {
     id: 4,
     name: "Smartwatches",
     slug: "smartwatches",
     count: 45,
-    image:
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
-  },
+    image:watch1
+    },
   {
     id: 5,
     name: "Cameras",
     slug: "cameras",
     count: 35,
-    image:
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500",
-  },
+    image:category10  },
   {
     id: 6,
     name: "Accessories",
     slug: "accessories",
     count: 90,
-    image:
-      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500",
-  },
+    image:category12  },
   {
     id: 7,
     name: "Tablets",
     slug: "tablets",
     count: 28,
-    image:
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=700&auto=format&fit=crop&q=80",
-  },
+    image:tablet1  },
   {
     id: 8,
     name: "Speakers",
     slug: "speakers",
     count: 34,
-    image:
-      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=700&auto=format&fit=crop&q=80",
-  },
+    image:speaker1  },
   {
     id: 9,
     name: "Gaming",
     slug: "gaming",
     count: 42,
-    image:
-      "https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=700&auto=format&fit=crop&q=80",
-  },
+    image:gaming1  },
   {
     id: 10,
     name: "Televisions",
     slug: "televisions",
     count: 19,
-    image:
-      "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=700&auto=format&fit=crop&q=80",
-  },
+    image:tv1  },
 ];
 
 export const products = [
@@ -101,9 +109,7 @@ export const products = [
     rating: 4.8,
     reviews: 120,
     badge: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
-  },
+    image:headphone2  },
   {
     id: 2,
     name: "Modern Smart Watch",
@@ -113,9 +119,8 @@ export const products = [
     rating: 4.6,
     reviews: 85,
     badge: "New Arrival",
-    image:
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
-  },
+    image:watch2
+    },
   {
     id: 3,
     name: "Professional Digital Camera",
@@ -125,9 +130,7 @@ export const products = [
     rating: 4.9,
     reviews: 60,
     badge: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600",
-  },
+    image:camera1  },
   {
     id: 4,
     name: "Premium Laptop",
@@ -137,9 +140,7 @@ export const products = [
     rating: 4.7,
     reviews: 95,
     badge: "Sale",
-    image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
-  },
+    image:laptop3  },
   {
     id: 5,
     name: "Latest Smartphone",
@@ -149,9 +150,7 @@ export const products = [
     rating: 4.5,
     reviews: 150,
     badge: "Trending",
-    image:
-      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600",
-  },
+    image:phone2  },
   {
     id: 6,
     name: "Bluetooth Earbuds",
@@ -161,9 +160,7 @@ export const products = [
     rating: 4.4,
     reviews: 75,
     badge: "Hot Deal",
-    image:
-      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600",
-  },
+    image:earbud1  },
   {
     id: 7,
     name: "Wireless Headset",
@@ -173,9 +170,7 @@ export const products = [
     rating: 4.6,
     reviews: 90,
     badge: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600",
-  },
+    image:tablet1  },
   {
     id: 8,
     name: "Smart Watch Series",
@@ -185,9 +180,7 @@ export const products = [
     rating: 4.8,
     reviews: 110,
     badge: "Best Seller",
-    image:
-      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600",
-  },
+    image:headphone3  },
   {
     id: 9,
     name: "Everyday Android Tablet",
@@ -197,9 +190,7 @@ export const products = [
     rating: 4.6,
     reviews: 48,
     badge: "New",
-    image:
-      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=700",
-  },
+    image:tablet1  },
   {
     id: 10,
     name: "Portable Bluetooth Speaker",
@@ -209,9 +200,7 @@ export const products = [
     rating: 4.7,
     reviews: 72,
     badge: "Popular",
-    image:
-      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=700",
-  },
+    image:speaker1  },
   {
     id: 11,
     name: "Wireless Gaming Controller",
@@ -221,9 +210,7 @@ export const products = [
     rating: 4.5,
     reviews: 39,
     badge: "Top Rated",
-    image:
-      "https://images.unsplash.com/photo-1592840496694-26d035b52b48?w=700",
-  },
+    image:gaming2  },
   {
     id: 12,
     name: "Ultra HD Smart Television",
@@ -233,9 +220,7 @@ export const products = [
     rating: 4.8,
     reviews: 56,
     badge: "Featured",
-    image:
-      "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=700",
-  },
+    image:tv2  },
   {
     id: 13,
     name: "Everyday Tech Accessory Kit",
@@ -245,9 +230,7 @@ export const products = [
     rating: 4.4,
     reviews: 31,
     badge: "Value Pick",
-    image:
-      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=700",
-  },
+    image:category12  },
 ];
 
 function CategoryCard({ category, isSelected, onSelect }) {

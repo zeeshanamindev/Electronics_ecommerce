@@ -49,8 +49,7 @@ import acc2 from "../assets/images/product/acc2.avif";
 
 
 export const FALLBACK_IMAGE =
-  "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&auto=format&fit=crop&q=80";
-
+category8;
 export const categories = [
   {
     id: 1,
